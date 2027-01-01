@@ -15,5 +15,7 @@ export default defineNuxtConfig({
     }
   },
   runtimeConfig: { public: { apiUrl: process.env.NUXT_PUBLIC_API_URL || '' } },
-  nitro: { prerender: { routes: ['/', '/projects'] } }
+  // Both application routes are explicit. Download links are static public
+  // assets, not pages for Nitro to crawl (including JSON CAD reports).
+  nitro: { prerender: { routes: ['/', '/projects'], crawlLinks: false } }
 })

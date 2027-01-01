@@ -1,4 +1,19 @@
 import { test, expect } from '@playwright/test'
+test('catalog is present before JavaScript and fonts are self-hosted', async ({ page, request }) => {
+  const response = await request.get('/projects')
+  expect(response.ok()).toBe(true)
+  const html = await response.text()
+  expect((html.match(/class="jewel-card"/g) || []).length).toBe(11)
+  expect((html.match(/class="repo-card"/g) || []).length).toBe(5)
+  const externalFonts: string[] = []
+  page.on('request', req => { if (/fonts\.(googleapis|gstatic)\.com/.test(req.url())) externalFonts.push(req.url()) })
+  await page.goto('/')
+  await page.evaluate(() => document.fonts.ready)
+  const fonts = await page.evaluate(() => performance.getEntriesByType('resource').map(entry => entry.name).filter(url => url.includes('.woff2')))
+  expect(fonts.length).toBeGreaterThan(0)
+  expect(fonts.every(url => new URL(url).origin === new URL(page.url()).origin)).toBe(true)
+  expect(externalFonts).toEqual([])
+})
 test('biography includes a GitHub profile link without overflow', async ({ page }) => {
   await page.goto('/')
   await expect(page.locator('.bio > div')).toHaveCount(3)

@@ -1,7 +1,12 @@
 <script setup lang="ts">
 import type { Jewel, Repo } from '~/composables/usePortfolio'
 const { locale, t, asset } = usePortfolio()
-const { data, error, status, refresh } = await useAsyncData('catalog', () => $fetch<{ jewels: Jewel[]; repos: Repo[] }>(asset('data/projects.json'), { timeout: 15000, retry: 1 }), { server: false, lazy: true, getCachedData: (key, app) => app.payload.data[key] ?? app.static.data[key] })
+const { data, error, status, refresh } = await useAsyncData('catalog', async () => {
+  // Include the catalog in prerendered HTML/payload so images are discoverable
+  // before hydration. Keep refresh available for the connected live catalog.
+  if (import.meta.server) return (await import('../public/data/projects.json')).default
+  return $fetch<{ jewels: Jewel[]; repos: Repo[] }>(asset('data/projects.json'), { timeout: 15000, retry: 1 })
+}, { lazy: true, getCachedData: (key, app) => app.payload.data[key] ?? app.static.data[key] })
 const projects = computed(() => data.value?.jewels || [])
 const repos = computed(() => data.value?.repos || [])
 const query = ref('')

@@ -8,11 +8,13 @@
   "devDependencies": {
     "@playwright/test": "^1.66.1",
     "@types/node": "^22.20.8",
+    "sharp": "^0.35.6",
     "typescript": "~5.8.3"
   },
   "scripts": {
     "dev": "npm run dev -w apps/client",
-    "sync": "node --experimental-strip-types scripts/sync-github.ts",
+    "sync": "node --experimental-strip-types scripts/sync-github.ts && npm run images",
+    "images": "node --experimental-strip-types scripts/optimize-images.ts",
     "generate": "npm run sync && npm run generate -w apps/client",
     "typecheck": "tsc -p tsconfig.scripts.json && npm run typecheck -w apps/client && npm run build -w apps/server",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",

@@ -17,6 +17,18 @@ test('biography includes a GitHub profile link without overflow', async ({ page 
   })).toBe(true)
   await page.goto('about:blank')
 })
+test('catalog previews show loading feedback and resolve to optimized images', async ({ page }) => {
+  await page.goto('/projects')
+  const firstPreview = page.locator('.jewel-media .preview-image').first()
+  await expect(firstPreview).toBeVisible()
+  await expect(firstPreview.locator('img')).toHaveAttribute('src', /-960\.webp/)
+  await expect.poll(() => firstPreview.locator('img').evaluate(image => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
+  await expect(firstPreview).toHaveClass(/is-loaded/)
+  await page.locator('.repo-art .preview-image').first().scrollIntoViewIfNeeded()
+  await expect.poll(() => page.locator('.repo-art .preview-image img').first().evaluate(image => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await page.goto('about:blank')
+})
 test('portrait, language switch, navigation, catalog and files', async ({ page }) => {
   const errors: string[] = []
   page.on('pageerror', error => errors.push(error.message))
@@ -29,7 +41,7 @@ test('portrait, language switch, navigation, catalog and files', async ({ page }
   expect(await page.locator('body').innerText()).not.toContain('Привет, я Камилла')
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
   await expect(page.locator('.portrait img')).toBeVisible()
-  await expect(page.locator('.portrait img')).toHaveJSProperty('naturalWidth', 1169)
+  await expect.poll(() => page.locator('.portrait img').evaluate(image => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
   const layout = await page.evaluate(() => {
     const rect = (selector: string) => document.querySelector(selector)!.getBoundingClientRect()
     const label = rect('.about-label'), heading = rect('.about-heading h1'), orbit = rect('.about-orbit'), photo = rect('.portrait img')
@@ -55,6 +67,7 @@ test('portrait, language switch, navigation, catalog and files', async ({ page }
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
   await page.getByRole('link', { name: 'Works', exact: false }).first().click()
   await expect(page.locator('.jewel-card')).toHaveCount(11)
+  await expect(page.locator('.jewel-media .preview-image').first()).toHaveClass(/is-loaded/)
    await expect(page.locator('.repo-card')).toHaveCount(5)
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
   const folder = page.locator('.jewel-links a').filter({ hasText: 'FOLDER / FILES' }).first()

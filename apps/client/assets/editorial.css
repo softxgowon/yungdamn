@@ -1,4 +1,11 @@
 :root{--serif:var(--sans)}
+.arrow-icon{display:inline-block;width:1em;height:1em;vertical-align:-.12em;flex:none}
+.preview-image{display:block;position:relative;width:100%;height:100%;background:#302e3a;overflow:hidden}
+.teaser-image>.preview-image{position:relative;inset:auto;padding:0;background:#f7f7f8;height:440px}
+.preview-image img{opacity:0}.preview-image.is-loaded img{opacity:1}
+.preview-status{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:36px;color:#d7d0e2;font:12px/1.6 var(--sans);background:linear-gradient(120deg,#302e3a,#3c3548)}
+.jewel-media:has(.is-loaded){background:#f7f7f8}.jewel-media .is-loaded{background:transparent}
+.repo-art .preview-image img{width:100%;height:100%;object-fit:cover;object-position:top}
 body em{font-style:normal!important}
 body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.025;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E")}
 .hero h1,.projects-hero h1{font-family:var(--serif);font-weight:500}

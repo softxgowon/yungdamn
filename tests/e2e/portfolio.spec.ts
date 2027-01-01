@@ -1,4 +1,22 @@
 import { test, expect } from '@playwright/test'
+test('biography includes a GitHub profile link without overflow', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.locator('.bio > div')).toHaveCount(3)
+  await expect(page.locator('.bio > div').nth(2).locator('dt')).toHaveText('GitHub')
+  const profile = page.locator('.bio').getByRole('link', { name: 'softxgowon', exact: true })
+  await expect(profile).toBeVisible()
+  await expect(profile).toHaveAttribute('href', 'https://github.com/softxgowon')
+  await expect(profile).toHaveAttribute('target', '_blank')
+  await expect(profile).toHaveAttribute('rel', 'noopener noreferrer')
+  expect(await page.evaluate(() => {
+    const bio = document.querySelector('.bio')!.getBoundingClientRect()
+    return [...document.querySelectorAll('.bio > div')].every(element => {
+      const rect = element.getBoundingClientRect()
+      return rect.left >= bio.left && rect.right <= bio.right + 1
+    }) && document.documentElement.scrollWidth <= innerWidth
+  })).toBe(true)
+  await page.goto('about:blank')
+})
 test('portrait, language switch, navigation, catalog and files', async ({ page }) => {
   const errors: string[] = []
   page.on('pageerror', error => errors.push(error.message))

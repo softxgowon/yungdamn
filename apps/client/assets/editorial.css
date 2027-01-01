@@ -30,6 +30,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:20;op
 .text-link{font-size:14px}
 .portrait figcaption,.bio dt,.contact-grid small{font-size:11px}
 .bio dd,.disciplines>div,.skills-grid p,.teaser-grid>div>p{font-size:14px}
+.bio{flex-wrap:wrap;column-gap:clamp(20px,4vw,70px);row-gap:24px;align-items:start}
 .contact-grid>a,.contact-grid>div{font-size:15px}
 .contact-section h2.contact-title{font:12px var(--mono);letter-spacing:.09em;margin:0 0 28px}
 .footer>span,.footer>a:last-child{font-size:12px}

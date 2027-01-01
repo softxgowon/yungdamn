@@ -1,0 +1,1060 @@
+{
+  "title": "Purple Moon - bracelet",
+  "reference": "https://www.instagram.com/reel/DfoeFP-R-cc/",
+  "units": "mm",
+  "valid_closed_breps": 168,
+  "metal_volume_mm3_sum": 315.76076917322416,
+  "estimated_mass_g": {
+    "Au585": 4.294346460755849,
+    "Ag925": 3.271281568634602
+  },
+  "layer_bounding_boxes_xyz_mm": {
+    "01_Chain": [
+      45.1423014931154,
+      64.35849602664669,
+      2.450830885783445
+    ],
+    "02_Moon_Gold": [
+      12.919964063621581,
+      33.940000000021385,
+      2.2350000000000003
+    ],
+    "03_Moon_Glass": [
+      12.239979840591506,
+      14.667864724781385,
+      2.6900000000000004
+    ],
+    "04_CZ": [
+      4.010000000000002,
+      33.36,
+      1.1629999999999998
+    ],
+    "05_Side_Ornaments": [
+      5.92706221927315,
+      47.20000000000357,
+      2.0000000000006217
+    ],
+    "06_Clasp_Ext": [
+      11.850000705632237,
+      23.649964072959968,
+      2.0400000000000027
+    ]
+  },
+  "design_dimensions_mm": {
+    "chain_link_outer_length": 3.86,
+    "chain_wire_diameter": 0.56,
+    "side_ornament_length": 11,
+    "extension_length": 18
+  },
+  "objects": [
+    {
+      "name": "Open crescent shaped seat",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 101.58240537368536,
+      "material": 0
+    },
+    {
+      "name": "Domed purple crescent",
+      "layer": "03_Moon_Glass",
+      "volume_mm3": 130.9776451998666,
+      "material": 1
+    },
+    {
+      "name": "Crescent rim -1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 3.417257673028278,
+      "material": 0
+    },
+    {
+      "name": "Crescent rim 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 5.496324456430823,
+      "material": 0
+    },
+    {
+      "name": "Inner star upper",
+      "layer": "04_CZ",
+      "volume_mm3": 0.6850632671999992,
+      "material": 2
+    },
+    {
+      "name": "Inner star upper bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.4598188547583746,
+      "material": 0
+    },
+    {
+      "name": "Inner star upper prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175045,
+      "material": 0
+    },
+    {
+      "name": "Inner star upper prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175056,
+      "material": 0
+    },
+    {
+      "name": "Inner star upper prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175052,
+      "material": 0
+    },
+    {
+      "name": "Inner star upper prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175056,
+      "material": 0
+    },
+    {
+      "name": "Inner star lower",
+      "layer": "04_CZ",
+      "volume_mm3": 1.052384399999994,
+      "material": 2
+    },
+    {
+      "name": "Inner star lower bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.5204543081347105,
+      "material": 0
+    },
+    {
+      "name": "Inner star lower prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175045,
+      "material": 0
+    },
+    {
+      "name": "Inner star lower prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617507,
+      "material": 0
+    },
+    {
+      "name": "Inner star lower prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617505,
+      "material": 0
+    },
+    {
+      "name": "Inner star lower prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617507,
+      "material": 0
+    },
+    {
+      "name": "Inner accent CZ",
+      "layer": "04_CZ",
+      "volume_mm3": 0.14987888279999992,
+      "material": 2
+    },
+    {
+      "name": "Inner accent CZ bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.3031772668734926,
+      "material": 0
+    },
+    {
+      "name": "Inner accent CZ prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175077,
+      "material": 0
+    },
+    {
+      "name": "Inner accent CZ prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175063,
+      "material": 0
+    },
+    {
+      "name": "Inner accent CZ prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617507,
+      "material": 0
+    },
+    {
+      "name": "Inner accent CZ prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175063,
+      "material": 0
+    },
+    {
+      "name": "Inner stone support 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.3208950007996326,
+      "material": 0
+    },
+    {
+      "name": "Inner stone support 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.37681374312278026,
+      "material": 0
+    },
+    {
+      "name": "Inner stone support 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.4073639621127435,
+      "material": 0
+    },
+    {
+      "name": "Shoulder connector -1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 1.3937651433351956,
+      "material": 0
+    },
+    {
+      "name": "Shoulder connector 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 1.3936448492958027,
+      "material": 0
+    },
+    {
+      "name": "Swept tail -1 -1",
+      "layer": "05_Side_Ornaments",
+      "volume_mm3": 3.3631940544149073,
+      "material": 0
+    },
+    {
+      "name": "Swept tail -1 1",
+      "layer": "05_Side_Ornaments",
+      "volume_mm3": 5.829085864009144,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 0",
+      "layer": "04_CZ",
+      "volume_mm3": 0.3440503007999989,
+      "material": 2
+    },
+    {
+      "name": "Side CZ -1 0 bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.37897158359323524,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 0 prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617513,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 0 prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617513,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 0 prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175125,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 0 prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175115,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 1",
+      "layer": "04_CZ",
+      "volume_mm3": 0.28166368319999896,
+      "material": 2
+    },
+    {
+      "name": "Side CZ -1 1 bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.3587597657994602,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 1 prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175115,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 1 prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175146,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 1 prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175125,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 1 prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617514,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 2",
+      "layer": "04_CZ",
+      "volume_mm3": 0.15965061119999882,
+      "material": 2
+    },
+    {
+      "name": "Side CZ -1 2 bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.3082302213218361,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 2 prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617513,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 2 prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617512,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 2 prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175118,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 2 prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175448,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 3",
+      "layer": "04_CZ",
+      "volume_mm3": 0.09239040000000014,
+      "material": 2
+    },
+    {
+      "name": "Side CZ -1 3 bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.2678065857395826,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 3 prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175382,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 3 prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175108,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 3 prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175368,
+      "material": 0
+    },
+    {
+      "name": "Side CZ -1 3 prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617539,
+      "material": 0
+    },
+    {
+      "name": "Curled side spur -1",
+      "layer": "05_Side_Ornaments",
+      "volume_mm3": 1.665730857304641,
+      "material": 0
+    },
+    {
+      "name": "Articulation -1 9.2",
+      "layer": "05_Side_Ornaments",
+      "volume_mm3": 1.1180732434198248,
+      "material": 0
+    },
+    {
+      "name": "Articulation -1 22.3",
+      "layer": "05_Side_Ornaments",
+      "volume_mm3": 1.1180732434197853,
+      "material": 0
+    },
+    {
+      "name": "Swept tail 1 -1",
+      "layer": "05_Side_Ornaments",
+      "volume_mm3": 3.3631940544149246,
+      "material": 0
+    },
+    {
+      "name": "Swept tail 1 1",
+      "layer": "05_Side_Ornaments",
+      "volume_mm3": 5.829085864009086,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 0",
+      "layer": "04_CZ",
+      "volume_mm3": 0.344050300800002,
+      "material": 2
+    },
+    {
+      "name": "Side CZ 1 0 bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.3789715835919995,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 0 prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175125,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 0 prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617513,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 0 prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175115,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 0 prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175125,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 1",
+      "layer": "04_CZ",
+      "volume_mm3": 0.2816636831999993,
+      "material": 2
+    },
+    {
+      "name": "Side CZ 1 1 bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.358759765799952,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 1 prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175108,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 1 prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175125,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 1 prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175125,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 1 prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175146,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 2",
+      "layer": "04_CZ",
+      "volume_mm3": 0.1596506111999997,
+      "material": 2
+    },
+    {
+      "name": "Side CZ 1 2 bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.3082302213203151,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 2 prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175108,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 2 prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617545,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 2 prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617511,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 2 prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175125,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 3",
+      "layer": "04_CZ",
+      "volume_mm3": 0.0923903999999996,
+      "material": 2
+    },
+    {
+      "name": "Side CZ 1 3 bezel",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.26780658574098626,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 3 prong 0",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175392,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 3 prong 1",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.020579526276175392,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 3 prong 2",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617538,
+      "material": 0
+    },
+    {
+      "name": "Side CZ 1 3 prong 3",
+      "layer": "02_Moon_Gold",
+      "volume_mm3": 0.02057952627617512,
+      "material": 0
+    },
+    {
+      "name": "Curled side spur 1",
+      "layer": "05_Side_Ornaments",
+      "volume_mm3": 1.6657308572997798,
+      "material": 0
+    },
+    {
+      "name": "Articulation 1 9.2",
+      "layer": "05_Side_Ornaments",
+      "volume_mm3": 1.118073243419123,
+      "material": 0
+    },
+    {
+      "name": "Articulation 1 22.3",
+      "layer": "05_Side_Ornaments",
+      "volume_mm3": 1.1180732434199685,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 00",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963318625,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 01",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400974502123,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 02",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963323785,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 03",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400973755067,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 04",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550350332356944,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 05",
+      "layer": "01_Chain",
+      "volume_mm3": 2.05504008319751,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 06",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550350332365195,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 07",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400922956875,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 08",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550350349220556,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 09",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040098208799,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 10",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963321875,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 11",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400998778704,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 12",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055035066047227,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 13",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550401287855804,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 14",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963323083,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 15",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400851683217,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 16",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963319344,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 17",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040097675541,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 18",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040096332634,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 19",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040097517037,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 20",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055035033235922,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 21",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400970635394,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 22",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055035033236323,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 23",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040093557823,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 24",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550350332356326,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 25",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400867083387,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 26",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055035033236276,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 27",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040092721563,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 28",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055035033235774,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 29",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040172305086,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 30",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040096332096,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 31",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963320263,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 32",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040096332333,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 33",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963321955,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 34",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040096332025,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 35",
+      "layer": "01_Chain",
+      "volume_mm3": 2.05504009589214,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 36",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550350660480636,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 37",
+      "layer": "01_Chain",
+      "volume_mm3": 2.05504009529397,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 38",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963485655,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 39",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400974265757,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 40",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963323234,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 41",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040080716027,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 42",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963315716,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 43",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040096197922,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 44",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040096331578,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 45",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400976518866,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 46",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550350332357783,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 47",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400976750636,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 48",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055035033236695,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 49",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400851684034,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 50",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550350332363356,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 51",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550401287863687,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 52",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055035033235988,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 53",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400998779703,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 54",
+      "layer": "01_Chain",
+      "volume_mm3": 2.05504009633209,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 55",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040098209055,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 56",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550350677343614,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 57",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040092295838,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 58",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963322604,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 59",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040083197297,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 60",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963325943,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 61",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400973754392,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 62",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550400963316284,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 63",
+      "layer": "01_Chain",
+      "volume_mm3": 2.055040097496201,
+      "material": 0
+    },
+    {
+      "name": "Oval cable link 64",
+      "layer": "01_Chain",
+      "volume_mm3": 2.0550350332354057,
+      "material": 0
+    },
+    {
+      "name": "Connector -1 0",
+      "layer": "01_Chain",
+      "volume_mm3": 1.734169331260209,
+      "material": 0
+    },
+    {
+      "name": "Connector -1 1",
+      "layer": "01_Chain",
+      "volume_mm3": 1.7341442738581305,
+      "material": 0
+    },
+    {
+      "name": "Connector -1 2",
+      "layer": "01_Chain",
+      "volume_mm3": 1.7341693312606292,
+      "material": 0
+    },
+    {
+      "name": "Connector 1 0",
+      "layer": "01_Chain",
+      "volume_mm3": 1.7341442791495363,
+      "material": 0
+    },
+    {
+      "name": "Connector 1 1",
+      "layer": "01_Chain",
+      "volume_mm3": 1.7341442706182835,
+      "material": 0
+    },
+    {
+      "name": "Connector 1 2",
+      "layer": "01_Chain",
+      "volume_mm3": 1.7341442791479795,
+      "material": 0
+    },
+    {
+      "name": "Lobster clasp body",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 11.518258208838498,
+      "material": 0
+    },
+    {
+      "name": "Lobster clasp gate",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 0.8910266044819863,
+      "material": 0
+    },
+    {
+      "name": "Extension 00",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 1.0439188400967305,
+      "material": 0
+    },
+    {
+      "name": "Extension 01",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 1.0439340583756211,
+      "material": 0
+    },
+    {
+      "name": "Extension 02",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 1.0439188400962562,
+      "material": 0
+    },
+    {
+      "name": "Extension 03",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 1.0439340583754402,
+      "material": 0
+    },
+    {
+      "name": "Extension 04",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 1.0439188400974306,
+      "material": 0
+    },
+    {
+      "name": "Extension 05",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 1.0439340583757797,
+      "material": 0
+    },
+    {
+      "name": "Extension 06",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 1.0439188400960853,
+      "material": 0
+    },
+    {
+      "name": "Extension 07",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 1.0439340583760186,
+      "material": 0
+    },
+    {
+      "name": "Extension 08",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 1.0439188400969552,
+      "material": 0
+    },
+    {
+      "name": "Round end tag",
+      "layer": "06_Clasp_Ext",
+      "volume_mm3": 4.580442107775649,
+      "material": 0
+    }
+  ],
+  "limitations": "Photo-based scale assumptions. Overlapping assembly volumes are summed, not boolean-unioned; masses are estimates. Clasp mechanism, tolerances and settings require manufacturing validation."
+}

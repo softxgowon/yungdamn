@@ -1,0 +1,96 @@
+{
+  "item": "Princess Bride Diamonds - Zenitsu ring set (Meridian Canary Engagement + Pave Band + Marquise Safety Pin)",
+  "reference": "instagram reel DezTkVOAj6D @princessbridediamonds (Huntington Beach CA, Oct 22), 21 canvas frames 720x1280",
+  "units": "mm / g",
+  "weights": {
+    "zenitsu_set": {
+      "metal_volume_mm3": 380.6,
+      "Au585_g": 5.18,
+      "Ag925_g": 3.94,
+      "GoldFilled_g": 3.39,
+      "Brass_g": 3.23,
+      "stones_mm3": {
+        "stone_Canary": 157.6,
+        "stone_White": 177.8
+      },
+      "stones_g_SG352": {
+        "stone_Canary": 0.55,
+        "stone_White": 0.63
+      },
+      "stones_total_g": 1.18,
+      "total_g_Ag925": 5.12
+    }
+  },
+  "sizes": {
+    "ring_size": "US 7, inner d 17.35 mm (all three bands)",
+    "canary_mm": "7 x 10 oval, depth ~4.3, N-S set (long axis along finger)",
+    "halo": "offset ellipse 5.0 x 6.3 tip up; 10 pear rays 1.8x3 radial + 3 rounds d2.2 at bottom",
+    "pave_mm": "28 rounds d1.3, band w1.6 t1.2",
+    "marquise_mm": "12 marquise 1.8x3.6 axial (tips to fist -Z) + 12 beads d1.2 on -Z edge, band w1.8 t1.2",
+    "stack_mm": "engagement z0, pave z-2.8, marquise z-7 (centers)"
+  },
+  "stone_materials": {
+    "CanaryDiamond": "canary yellow diamond, SG 3.52 (принято)",
+    "WhiteDiamonds": "белые бриллианты, SG 3.52"
+  },
+  "objects_placed": 83,
+  "capture": {
+    "capture_px_per_mm": 24.924,
+    "calib_center_px": [
+      599.5,
+      568.9
+    ],
+    "mk2_validation_err_px": 2.2,
+    "frustum_check_alpha_bbox_diff_px": 0.0,
+    "alpha_bbox_cap_front": [
+      353.0,
+      367.0,
+      846.0,
+      832.0
+    ],
+    "comp_head_f13": {
+      "photo_canary_px": [
+        354.1,
+        618.4
+      ],
+      "photo_canary_L_W_px": [
+        122.5,
+        76.2
+      ],
+      "photo_canary_ang_deg": 289.9,
+      "photo_px_per_mm_major": 12.25,
+      "k_u": 0.4913,
+      "k_v": 0.4367,
+      "residuals_px": {
+        "MK0": 4.1,
+        "MK1": 10.5,
+        "MK2": 18.9
+      }
+    },
+    "comp_stack_f18": {
+      "photo_canary_px": [
+        377.5,
+        653.7
+      ],
+      "photo_canary_L_W_px": [
+        116.9,
+        67.6
+      ],
+      "photo_canary_ang_deg": 259.9,
+      "photo_px_per_mm_major": 11.69,
+      "k_u": 0.469,
+      "k_v": 0.3874,
+      "residuals_px": {
+        "MK0": 23.3,
+        "MK1": 3.8,
+        "MK2": 1.4
+      }
+    }
+  },
+  "composites": {
+    "comp_head.jpg": "f13 (head macro, tilt ~30 deg) + cap_front.png, canary-mask solve, alpha 0.5",
+    "comp_stack.jpg": "f18 (stack on hand) + cap_front.png, canary-mask solve, alpha 0.5",
+    "check_head.png": "QA: blue photo canary fit, magenta markers, red extremes, green halo ellipse + marquise band rect",
+    "check_stack.png": "QA overlay comp_stack"
+  }
+}

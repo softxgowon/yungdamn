@@ -1,0 +1,750 @@
+{
+  "jewels": [
+    {
+      "id": "necklace_rose_moon",
+      "title": {
+        "ru": "Rose Moon — ожерелье",
+        "en": "Rose Moon necklace"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "Ожерелье с камнями на основной цепи и мини-цепочкой рядом с розовой луной.",
+        "en": "A gemstone-set necklace with a side chain and rose crescent pendant."
+      },
+      "preview": "jewelry/necklace_rose_moon/Necklace_Front.png",
+      "folder": "jewelry/necklace_rose_moon/index.html",
+      "files": [
+        {
+          "name": "Necklace_Front.png",
+          "url": "jewelry/necklace_rose_moon/Necklace_Front.png",
+          "size": 517676
+        },
+        {
+          "name": "Pendant_Detail.png",
+          "url": "jewelry/necklace_rose_moon/Pendant_Detail.png",
+          "size": 1329205
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/necklace_rose_moon/REPORT.md",
+          "size": 8697
+        },
+        {
+          "name": "RoseMoon_Necklace.3dm",
+          "url": "jewelry/necklace_rose_moon/RoseMoon_Necklace.3dm",
+          "size": 26148502
+        }
+      ]
+    },
+    {
+      "id": "earrings_rose_moon",
+      "title": {
+        "ru": "Rose Moon — серьги",
+        "en": "Rose Moon earrings"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "Пара серёг с кольцами, цепочками, полумесяцами и каплями.",
+        "en": "Hoop earrings with chains, rose crescents and pear drops."
+      },
+      "preview": "jewelry/earrings_rose_moon/cap_34.png",
+      "folder": "jewelry/earrings_rose_moon/index.html",
+      "files": [
+        {
+          "name": "cap_34.png",
+          "url": "jewelry/earrings_rose_moon/cap_34.png",
+          "size": 536810
+        },
+        {
+          "name": "cap_back.png",
+          "url": "jewelry/earrings_rose_moon/cap_back.png",
+          "size": 97509
+        },
+        {
+          "name": "cap_detail.png",
+          "url": "jewelry/earrings_rose_moon/cap_detail.png",
+          "size": 993140
+        },
+        {
+          "name": "cap_dims.png",
+          "url": "jewelry/earrings_rose_moon/cap_dims.png",
+          "size": 1035892
+        },
+        {
+          "name": "cap_front.png",
+          "url": "jewelry/earrings_rose_moon/cap_front.png",
+          "size": 602609
+        },
+        {
+          "name": "cap_side.png",
+          "url": "jewelry/earrings_rose_moon/cap_side.png",
+          "size": 397337
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/earrings_rose_moon/REPORT.md",
+          "size": 8047
+        },
+        {
+          "name": "RoseMoon_Earrings.3dm",
+          "url": "jewelry/earrings_rose_moon/RoseMoon_Earrings.3dm",
+          "size": 7621233
+        }
+      ]
+    },
+    {
+      "id": "earrings_orbital_echo",
+      "title": {
+        "ru": "Orbital Echo — серьги",
+        "en": "Orbital Echo earrings"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "Орбитальный ювелирный дизайн.",
+        "en": "Orbital jewelry design."
+      },
+      "preview": "jewelry/earrings_orbital_echo/cap_34.png",
+      "folder": "jewelry/earrings_orbital_echo/index.html",
+      "files": [
+        {
+          "name": "cap_34.png",
+          "url": "jewelry/earrings_orbital_echo/cap_34.png",
+          "size": 310403
+        },
+        {
+          "name": "cap_back.png",
+          "url": "jewelry/earrings_orbital_echo/cap_back.png",
+          "size": 309971
+        },
+        {
+          "name": "cap_detail.png",
+          "url": "jewelry/earrings_orbital_echo/cap_detail.png",
+          "size": 243148
+        },
+        {
+          "name": "cap_dims.png",
+          "url": "jewelry/earrings_orbital_echo/cap_dims.png",
+          "size": 355520
+        },
+        {
+          "name": "cap_front.png",
+          "url": "jewelry/earrings_orbital_echo/cap_front.png",
+          "size": 355268
+        },
+        {
+          "name": "cap_side.png",
+          "url": "jewelry/earrings_orbital_echo/cap_side.png",
+          "size": 164877
+        },
+        {
+          "name": "Orbital_Echo_Earrings.3dm.gz.part001",
+          "url": "jewelry/earrings_orbital_echo/Orbital_Echo_Earrings.3dm.gz.part001",
+          "size": 25864207
+        },
+        {
+          "name": "restore-model.py",
+          "url": "jewelry/earrings_orbital_echo/restore-model.py",
+          "size": 601
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/earrings_orbital_echo/REPORT.md",
+          "size": 4463
+        }
+      ]
+    },
+    {
+      "id": "earrings_moonsnake_set",
+      "title": {
+        "ru": "Moon Snake — серьги",
+        "en": "Moon Snake earrings"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "Ювелирный дизайн Moon Snake.",
+        "en": "Moon Snake jewelry design."
+      },
+      "preview": "jewelry/earrings_moonsnake_set/cap_pair_front.png",
+      "folder": "jewelry/earrings_moonsnake_set/index.html",
+      "files": [
+        {
+          "name": "cap_back.png",
+          "url": "jewelry/earrings_moonsnake_set/cap_back.png",
+          "size": 100387
+        },
+        {
+          "name": "cap_dims.png",
+          "url": "jewelry/earrings_moonsnake_set/cap_dims.png",
+          "size": 1278840
+        },
+        {
+          "name": "cap_pair_front.png",
+          "url": "jewelry/earrings_moonsnake_set/cap_pair_front.png",
+          "size": 1122372
+        },
+        {
+          "name": "cap_side34.png",
+          "url": "jewelry/earrings_moonsnake_set/cap_side34.png",
+          "size": 506088
+        },
+        {
+          "name": "cap_single_34.png",
+          "url": "jewelry/earrings_moonsnake_set/cap_single_34.png",
+          "size": 948876
+        },
+        {
+          "name": "cap_zoom_beauty.png",
+          "url": "jewelry/earrings_moonsnake_set/cap_zoom_beauty.png",
+          "size": 1154620
+        },
+        {
+          "name": "cap_zoom_moon.png",
+          "url": "jewelry/earrings_moonsnake_set/cap_zoom_moon.png",
+          "size": 1140699
+        },
+        {
+          "name": "MoonSnake_Earrings.3dm",
+          "url": "jewelry/earrings_moonsnake_set/MoonSnake_Earrings.3dm",
+          "size": 23030446
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/earrings_moonsnake_set/REPORT.md",
+          "size": 7463
+        },
+        {
+          "name": "report_earrings.json",
+          "url": "jewelry/earrings_moonsnake_set/report_earrings.json",
+          "size": 3853
+        },
+        {
+          "name": "study/render_moonL.jpg",
+          "url": "jewelry/earrings_moonsnake_set/study__render_moonL.jpg",
+          "size": 337058
+        },
+        {
+          "name": "study/render_moonR.jpg",
+          "url": "jewelry/earrings_moonsnake_set/study__render_moonR.jpg",
+          "size": 336142
+        },
+        {
+          "name": "study/render_stripL.jpg",
+          "url": "jewelry/earrings_moonsnake_set/study__render_stripL.jpg",
+          "size": 155281
+        }
+      ]
+    },
+    {
+      "id": "bracelet_rapunzel",
+      "title": {
+        "ru": "Рапунцель — браслеты",
+        "en": "Rapunzel bracelets"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "Комплект браслетов с декоративными деталями.",
+        "en": "A bracelet set with decorative details."
+      },
+      "preview": "jewelry/bracelet_rapunzel/cap_34.png",
+      "folder": "jewelry/bracelet_rapunzel/index.html",
+      "files": [
+        {
+          "name": "cap_34.png",
+          "url": "jewelry/bracelet_rapunzel/cap_34.png",
+          "size": 745377
+        },
+        {
+          "name": "cap_back.png",
+          "url": "jewelry/bracelet_rapunzel/cap_back.png",
+          "size": 67726
+        },
+        {
+          "name": "cap_detail.png",
+          "url": "jewelry/bracelet_rapunzel/cap_detail.png",
+          "size": 1118304
+        },
+        {
+          "name": "cap_dims.png",
+          "url": "jewelry/bracelet_rapunzel/cap_dims.png",
+          "size": 491203
+        },
+        {
+          "name": "cap_front.png",
+          "url": "jewelry/bracelet_rapunzel/cap_front.png",
+          "size": 477767
+        },
+        {
+          "name": "cap_side.png",
+          "url": "jewelry/bracelet_rapunzel/cap_side.png",
+          "size": 549663
+        },
+        {
+          "name": "Rapunzel_Bracelets.3dm",
+          "url": "jewelry/bracelet_rapunzel/Rapunzel_Bracelets.3dm",
+          "size": 40995255
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/bracelet_rapunzel/REPORT.md",
+          "size": 6089
+        }
+      ]
+    },
+    {
+      "id": "bracelet_moon_set",
+      "title": {
+        "ru": "Purple Moon - браслет",
+        "en": "Purple Moon bracelet"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "Открытый объёмный серп с фиолетовой вставкой, камнями по внутреннему краю и изогнутыми боковыми элементами на овальной цепочке.",
+        "en": "An open domed purple crescent with inner-edge stones, curved side ornaments and an oval-link chain."
+      },
+      "preview": "jewelry/bracelet_moon_set/cap_top.png",
+      "folder": "jewelry/bracelet_moon_set/index.html",
+      "files": [
+        {
+          "name": "cap_moon.png",
+          "url": "jewelry/bracelet_moon_set/cap_moon.png",
+          "size": 347801
+        },
+        {
+          "name": "cap_side.png",
+          "url": "jewelry/bracelet_moon_set/cap_side.png",
+          "size": 256021
+        },
+        {
+          "name": "cap_top.png",
+          "url": "jewelry/bracelet_moon_set/cap_top.png",
+          "size": 308940
+        },
+        {
+          "name": "Moon_Bracelet.3dm",
+          "url": "jewelry/bracelet_moon_set/Moon_Bracelet.3dm",
+          "size": 2649638
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/bracelet_moon_set/REPORT.md",
+          "size": 3772
+        },
+        {
+          "name": "report_moon.json",
+          "url": "jewelry/bracelet_moon_set/report_moon.json",
+          "size": 25618
+        }
+      ]
+    },
+    {
+      "id": "necklace_violet",
+      "title": {
+        "ru": "Violet Dream — ожерелье",
+        "en": "Violet Dream necklace"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "Ожерелье в палитре Violet Vignette.",
+        "en": "Necklace in the Violet Vignette palette."
+      },
+      "preview": "jewelry/necklace_violet/cap_34.png",
+      "folder": "jewelry/necklace_violet/index.html",
+      "files": [
+        {
+          "name": "cap_34.png",
+          "url": "jewelry/necklace_violet/cap_34.png",
+          "size": 479177
+        },
+        {
+          "name": "cap_back.png",
+          "url": "jewelry/necklace_violet/cap_back.png",
+          "size": 218829
+        },
+        {
+          "name": "cap_dims.png",
+          "url": "jewelry/necklace_violet/cap_dims.png",
+          "size": 1564091
+        },
+        {
+          "name": "cap_front.png",
+          "url": "jewelry/necklace_violet/cap_front.png",
+          "size": 1402078
+        },
+        {
+          "name": "cap_zoom_medallion.png",
+          "url": "jewelry/necklace_violet/cap_zoom_medallion.png",
+          "size": 1517480
+        },
+        {
+          "name": "Necklace_VioletDream.3dm.gz.part001",
+          "url": "jewelry/necklace_violet/Necklace_VioletDream.3dm.gz.part001",
+          "size": 45000000
+        },
+        {
+          "name": "Necklace_VioletDream.3dm.gz.part002",
+          "url": "jewelry/necklace_violet/Necklace_VioletDream.3dm.gz.part002",
+          "size": 45000000
+        },
+        {
+          "name": "Necklace_VioletDream.3dm.gz.part003",
+          "url": "jewelry/necklace_violet/Necklace_VioletDream.3dm.gz.part003",
+          "size": 45000000
+        },
+        {
+          "name": "Necklace_VioletDream.3dm.gz.part004",
+          "url": "jewelry/necklace_violet/Necklace_VioletDream.3dm.gz.part004",
+          "size": 45000000
+        },
+        {
+          "name": "Necklace_VioletDream.3dm.gz.part005",
+          "url": "jewelry/necklace_violet/Necklace_VioletDream.3dm.gz.part005",
+          "size": 45000000
+        },
+        {
+          "name": "Necklace_VioletDream.3dm.gz.part006",
+          "url": "jewelry/necklace_violet/Necklace_VioletDream.3dm.gz.part006",
+          "size": 25582155
+        },
+        {
+          "name": "restore-model.py",
+          "url": "jewelry/necklace_violet/restore-model.py",
+          "size": 787
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/necklace_violet/REPORT.md",
+          "size": 5496
+        },
+        {
+          "name": "report_necklace.json",
+          "url": "jewelry/necklace_violet/report_necklace.json",
+          "size": 2145
+        }
+      ]
+    },
+    {
+      "id": "jewelry_set",
+      "title": {
+        "ru": "Rose Hand Chain — комплект",
+        "en": "Rose Hand Chain set"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "Ажурная бабочка, раскрытые завитки с розово-сиреневыми бусинами, кольца и браслет с цветком.",
+        "en": "An open-wire butterfly, pink-lilac beaded scrolls, rings and a flower bracelet."
+      },
+      "preview": "jewelry/jewelry_set/render_full_set.png",
+      "folder": "jewelry/jewelry_set/index.html",
+      "files": [
+        {
+          "name": "render_01_ring_rose.png",
+          "url": "jewelry/jewelry_set/render_01_ring_rose.png",
+          "size": 242956
+        },
+        {
+          "name": "render_02_ring_scroll.png",
+          "url": "jewelry/jewelry_set/render_02_ring_scroll.png",
+          "size": 172572
+        },
+        {
+          "name": "render_03_ring_petal.png",
+          "url": "jewelry/jewelry_set/render_03_ring_petal.png",
+          "size": 165926
+        },
+        {
+          "name": "render_05_hand_chain.png",
+          "url": "jewelry/jewelry_set/render_05_hand_chain.png",
+          "size": 90598
+        },
+        {
+          "name": "render_06_bracelet.png",
+          "url": "jewelry/jewelry_set/render_06_bracelet.png",
+          "size": 100453
+        },
+        {
+          "name": "render_full_set.png",
+          "url": "jewelry/jewelry_set/render_full_set.png",
+          "size": 199459
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/jewelry_set/REPORT.md",
+          "size": 4604
+        },
+        {
+          "name": "report_reference.json",
+          "url": "jewelry/jewelry_set/report_reference.json",
+          "size": 2209
+        },
+        {
+          "name": "Rose_HandChain_Set.3dm",
+          "url": "jewelry/jewelry_set/Rose_HandChain_Set.3dm",
+          "size": 18721156
+        }
+      ]
+    },
+    {
+      "id": "rings_sylveon",
+      "title": {
+        "ru": "Sylveon — кольца",
+        "en": "Sylveon rings"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "Дизайн колец Sylveon.",
+        "en": "Sylveon ring design."
+      },
+      "preview": "jewelry/rings_sylveon/cap_34.png",
+      "folder": "jewelry/rings_sylveon/index.html",
+      "files": [
+        {
+          "name": "cap_34.png",
+          "url": "jewelry/rings_sylveon/cap_34.png",
+          "size": 783542
+        },
+        {
+          "name": "cap_back.png",
+          "url": "jewelry/rings_sylveon/cap_back.png",
+          "size": 611094
+        },
+        {
+          "name": "cap_detail.png",
+          "url": "jewelry/rings_sylveon/cap_detail.png",
+          "size": 1062192
+        },
+        {
+          "name": "cap_dims.png",
+          "url": "jewelry/rings_sylveon/cap_dims.png",
+          "size": 636099
+        },
+        {
+          "name": "cap_front.png",
+          "url": "jewelry/rings_sylveon/cap_front.png",
+          "size": 610930
+        },
+        {
+          "name": "cap_side.png",
+          "url": "jewelry/rings_sylveon/cap_side.png",
+          "size": 264627
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/rings_sylveon/REPORT.md",
+          "size": 5864
+        },
+        {
+          "name": "Sylveon_Rings.3dm",
+          "url": "jewelry/rings_sylveon/Sylveon_Rings.3dm",
+          "size": 7674667
+        }
+      ]
+    },
+    {
+      "id": "ring_jeulia",
+      "title": {
+        "ru": "Mystic Violet - кольцо",
+        "en": "Mystic Violet ring"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "3D-модель кольца.",
+        "en": "3D ring model."
+      },
+      "preview": "jewelry/ring_jeulia/cap_34.png",
+      "folder": "jewelry/ring_jeulia/index.html",
+      "files": [
+        {
+          "name": "cap_34.png",
+          "url": "jewelry/ring_jeulia/cap_34.png",
+          "size": 428936
+        },
+        {
+          "name": "cap_back.png",
+          "url": "jewelry/ring_jeulia/cap_back.png",
+          "size": 120002
+        },
+        {
+          "name": "cap_dims.png",
+          "url": "jewelry/ring_jeulia/cap_dims.png",
+          "size": 107543
+        },
+        {
+          "name": "cap_front.png",
+          "url": "jewelry/ring_jeulia/cap_front.png",
+          "size": 83686
+        },
+        {
+          "name": "cap_head.png",
+          "url": "jewelry/ring_jeulia/cap_head.png",
+          "size": 76343
+        },
+        {
+          "name": "cap_top.png",
+          "url": "jewelry/ring_jeulia/cap_top.png",
+          "size": 725030
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/ring_jeulia/REPORT.md",
+          "size": 8832
+        },
+        {
+          "name": "report_ring.json",
+          "url": "jewelry/ring_jeulia/report_ring.json",
+          "size": 4664
+        },
+        {
+          "name": "Ring_JERC0478.3dm",
+          "url": "jewelry/ring_jeulia/Ring_JERC0478.3dm",
+          "size": 13618233
+        }
+      ]
+    },
+    {
+      "id": "ring_zenitsu",
+      "title": {
+        "ru": "Zenitsu — кольцо",
+        "en": "Zenitsu ring"
+      },
+      "category": {
+        "ru": "Ювелирное 3D-моделирование",
+        "en": "Jewelry 3D modeling"
+      },
+      "description": {
+        "ru": "Дизайн кольца Zenitsu.",
+        "en": "Zenitsu ring design."
+      },
+      "preview": "jewelry/ring_zenitsu/cap_34.png",
+      "folder": "jewelry/ring_zenitsu/index.html",
+      "files": [
+        {
+          "name": "cap_34.png",
+          "url": "jewelry/ring_zenitsu/cap_34.png",
+          "size": 552414
+        },
+        {
+          "name": "cap_back.png",
+          "url": "jewelry/ring_zenitsu/cap_back.png",
+          "size": 468716
+        },
+        {
+          "name": "cap_dims.png",
+          "url": "jewelry/ring_zenitsu/cap_dims.png",
+          "size": 376242
+        },
+        {
+          "name": "cap_front.png",
+          "url": "jewelry/ring_zenitsu/cap_front.png",
+          "size": 224266
+        },
+        {
+          "name": "cap_head.png",
+          "url": "jewelry/ring_zenitsu/cap_head.png",
+          "size": 310769
+        },
+        {
+          "name": "cap_solve.png",
+          "url": "jewelry/ring_zenitsu/cap_solve.png",
+          "size": 223927
+        },
+        {
+          "name": "cap_top.png",
+          "url": "jewelry/ring_zenitsu/cap_top.png",
+          "size": 996634
+        },
+        {
+          "name": "REPORT.md",
+          "url": "jewelry/ring_zenitsu/REPORT.md",
+          "size": 12676
+        },
+        {
+          "name": "report_zenitsu.json",
+          "url": "jewelry/ring_zenitsu/report_zenitsu.json",
+          "size": 2858
+        },
+        {
+          "name": "Ring_Zenitsu.3dm",
+          "url": "jewelry/ring_zenitsu/Ring_Zenitsu.3dm",
+          "size": 14983976
+        }
+      ]
+    }
+  ],
+  "repos": [
+    {
+      "name": "delirium",
+      "description": "3D atlas of psychiatric drugs",
+      "url": "https://github.com/softxgowon/delirium",
+      "pages": "https://softxgowon.github.io/delirium/",
+      "language": "Python",
+      "preview": "images/repos/delirium.png",
+      "previewKind": "web"
+    },
+    {
+      "name": "yumetown",
+      "description": "\"dreams' dairy\" tracker",
+      "url": "https://github.com/softxgowon/yumetown",
+      "pages": "https://softxgowon.github.io/yumetown/",
+      "language": "Scala",
+      "preview": "images/repos/yumetown.png",
+      "previewKind": "web"
+    },
+    {
+      "name": "yungquake",
+      "description": "seismic activity tracker",
+      "url": "https://github.com/softxgowon/yungquake",
+      "pages": "https://softxgowon.github.io/yungquake/",
+      "language": "TypeScript",
+      "preview": "images/repos/yungquake.png",
+      "previewKind": "web"
+    },
+    {
+      "name": "yungfly",
+      "description": "touristic agency's web application",
+      "url": "https://github.com/softxgowon/yungfly",
+      "pages": "https://softxgowon.github.io/yungfly/",
+      "language": "Vue",
+      "preview": "images/repos/yungfly.png",
+      "previewKind": "web"
+    },
+    {
+      "name": "yunglab-games",
+      "description": "a web-application for game development studies",
+      "url": "https://github.com/softxgowon/yunglab-games",
+      "pages": null,
+      "language": "TypeScript",
+      "preview": "images/repos/yunglab-games.png",
+      "previewKind": "web"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "item": "Jeulia JERC0478 Gothic Black Purple-Blue Oval Cut Statement Ring",
+  "reference": "official gallery g1-g6 (800x800) + instagram post DdRn3q4jQbc (c2 1080x1350, tilted ~25deg)",
+  "official_spec": {
+    "primary_stone": "1x oval 6x8 mm, 1 ct, Jeulia Stone, violet-blue",
+    "side_stones": "12x (marquise 1.5x3, round 1.5), 0.46 ct total",
+    "metal": "925 silver, black rhodium plating",
+    "band": "width 2.2, thickness 1.2, height 5.39",
+    "official_weight_g": 3.6
+  },
+  "units": "mm / g",
+  "weights": {
+    "ring_JERC0478": {
+      "metal_volume_mm3": 238.5,
+      "Au585_g": 3.24,
+      "Ag925_g": 2.47,
+      "GoldFilled_g": 2.12,
+      "Brass_g": 2.03,
+      "stones_mm3": {
+        "stone_Center": 105.6,
+        "stone_Marquise": 14.1,
+        "stone_Round": 10.6
+      },
+      "stones_g_JeuliaSG39": {
+        "stone_Center": 0.41,
+        "stone_Marquise": 0.05,
+        "stone_Round": 0.04
+      },
+      "stones_total_g": 0.5,
+      "total_g_Ag925": 2.97
+    }
+  },
+  "specs": [
+    "Овал 6x8 мм (1 ct), длинной осью вдоль пальца, на 6 шариковых когтях d1.7",
+    "Осевой каскад головы: маркиза 1.5x3 сверху + овал + висячая маркиза снизу, между ними шариковые когти и круглые камни d1.5",
+    "Лозы по плечам: рельсы на шинке с чередованием маркиза 1.5x3 / круг d1.5, маркизы в шариковых гнёздах",
+    "Гроздья чёрного зерна на концах лоз (шары d1.2-2.1)",
+    "Шинка: US 7 (d17.35), ширина 2.2, толщина 1.2, чёрный родий"
+  ],
+  "sizes": {
+    "ring_size": "US 7, inner d 17.35 mm",
+    "stone_mm": "6 x 8 (oval), depth ~4.2",
+    "marquise_mm": "1.5 x 3",
+    "round_mm": "1.5",
+    "band_mm": "w 2.2 x t 1.2",
+    "prong_ball_mm": "d 1.7",
+    "overall_mm": "23.5 x 24.4 x 18.6 (head+vines)"
+  },
+  "materials_v4": {
+    "note": "per-object (MaterialFromObject); Layer.MaterialIndex unavailable in Rhino 9 WIP",
+    "Rhodium_Black_v4": {
+      "index": 1510,
+      "diffuse": [18, 18, 24],
+      "specular": [48, 48, 60],
+      "shine": 90,
+      "reflectivity": 0.02,
+      "on": ["01_Band_Black (15 obj)", "04_Balls_Black (28 obj)"]
+    },
+    "Violet_Deep_v4": {
+      "index": 1511,
+      "diffuse": [50, 28, 145],
+      "specular": [140, 140, 190],
+      "shine": 120,
+      "reflectivity": 0.18,
+      "transparency": 0.03,
+      "on": ["02_Stone_Center (1 obj)"]
+    },
+    "Violet_Deep_Side_v4": {
+      "index": 1512,
+      "diffuse": [60, 36, 155],
+      "specular": [145, 145, 195],
+      "shine": 120,
+      "reflectivity": 0.16,
+      "transparency": 0.03,
+      "on": ["03_Stone_Side (12 obj)"]
+    }
+  },
+  "captures": {
+    "px_per_mm": 25.1,
+    "isotropy_err_pct": 0.0,
+    "capC_stone_center_px": [602.86, 601.4],
+    "views": ["front", "front_mk", "mk_only", "34 (az35 el15)", "top", "back", "head", "dims"]
+  },
+  "composites": {
+    "comp_ring.jpg": {
+      "base": "ref/official/g3.jpg (800x800, front view)",
+      "type": "precise solve",
+      "photo_scale_px_per_mm": { "s_x": 20.83, "s_y": 18.88 },
+      "scale_sources": "oval mask bbox (330,249,125,151); cross-checks: marquise 56px/3mm=18.7 ok, MK2 predicted 328.8 vs mask 330 ok",
+      "anchor_photo_px": [391.3, 346.5],
+      "anchor_model_mm": [0.0, 12.4, 0.0],
+      "rotation_deg": 0,
+      "capture_px_per_mm": 25.1,
+      "alpha": 0.55,
+      "caveats": [
+        "vine tips on photo ~4 mm longer (photo perspective, ring tilted)",
+        "oval mask asymmetric (crown highlight top, dark pavilion bottom); anchor at centroid, head visually confirmed"
+      ],
+      "qa": "check_ring.png"
+    },
+    "comp_ring_c2.jpg": {
+      "base": "ref/post_DdRn3q4jQbc_c2.jpg (1080x1350, camera tilted ~25deg)",
+      "type": "visual only",
+      "photo_scale_px_per_mm": { "s_x": 40.8, "s_y": 31.0 },
+      "anchor_photo_px": [553.0, 694.0],
+      "rotation_deg": 0,
+      "alpha": 0.55,
+      "caveats": [
+        "photo oval nearly round (231x233 px) due to tilt - vines cannot align metrically, photo vines droop"
+      ],
+      "qa": "check_ring_c2.png"
+    }
+  },
+  "stone_materials": {
+    "JeuliaStone": "синтетический аналог шпинеля, SG 3.9 (принято), фиолетово-синий"
+  },
+  "objects_placed": 56,
+  "deliverables": ["Ring_JERC0478.3dm", "REPORT.md", "comp_ring.jpg", "comp_ring_c2.jpg", "captures x8"]
+}

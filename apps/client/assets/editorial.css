@@ -1,0 +1,67 @@
+:root{--serif:var(--sans)}
+body em{font-style:normal!important}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.025;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E")}
+.hero h1,.projects-hero h1{font-family:var(--serif);font-weight:500}
+.hero h1{font-size:clamp(45px,6.6vw,94px)}
+.repo-screenshot{width:100%;height:100%;display:block;object-fit:cover;object-position:top}
+.file-list{max-height:330px;overflow:auto}.file-list a>span{overflow-wrap:anywhere;min-width:0}
+:focus-visible{outline:2px solid var(--turnip);outline-offset:5px}
+.brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.chemical-mark{width:32px;height:32px;flex:none;color:var(--turnip)}
+.about{padding-top:48px}
+.about-label{display:block}
+.about-heading{position:relative;display:grid;grid-template-columns:minmax(260px,.82fr) 1.18fr;align-items:center;gap:clamp(36px,6vw,90px);margin:18px 0 68px}
+.about-heading h1{font-size:clamp(40px,5.2vw,68px);white-space:nowrap;letter-spacing:-.04em;line-height:1.05;font-weight:500;margin:0}
+.about-heading h1 em{font:inherit;color:var(--turnip)}
+.about-orbit{position:relative;justify-self:start;width:100%;max-width:600px;height:0}
+.about-orbit .orbit-scene{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(240px,28vw,380px);height:190px;mask-image:radial-gradient(ellipse,black 38%,transparent 75%)}
+.skills-section .split{display:grid;grid-template-columns:minmax(260px,.82fr) 1.18fr;gap:clamp(36px,6vw,90px)}
+.skills-orbit{justify-self:start;width:100%;max-width:600px}
+.skills-orbit .orbit-scene{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(240px,28vw,380px);height:190px}
+.about-orbit .orbit-scene,.skills-orbit .orbit-scene{left:calc(50% + 228.75px)}
+.about,.skills-section{overflow-x:clip}
+.portrait{width:100%;max-width:none}
+.portrait img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;filter:none}
+.about-grid{padding-left:0;gap:clamp(36px,6vw,90px);align-items:start}
+.about-copy{padding-top:0}
+.eyebrow{font-size:12px}
+.header nav{font-size:14px}
+.language,.contact-top{font-size:13px}
+.text-link{font-size:14px}
+.portrait figcaption,.bio dt,.contact-grid small{font-size:11px}
+.bio dd,.disciplines>div,.skills-grid p,.teaser-grid>div>p{font-size:14px}
+.contact-grid>a,.contact-grid>div{font-size:15px}
+.contact-section h2.contact-title{font:12px var(--mono);letter-spacing:.09em;margin:0 0 28px}
+.footer>span,.footer>a:last-child{font-size:12px}
+.filter-tabs button,.search-field input,.file-list a{font-size:13px}
+.gallery-label,.jewel-links,.repo-meta,.repo-serial,.project-index,.teaser-image>span{font-size:11px}
+.repo-card>p{font-size:13px}
+.teaser-image img{height:440px;aspect-ratio:auto;object-fit:contain;padding:24px 24px 58px}
+.teaser-image:hover img{transform:none}
+.jewel-media[href*="/bracelet_moon_set/"] img{object-fit:contain;padding:16px}
+.jewel-media[href*="/bracelet_moon_set/"]:hover img{transform:none}
+.jewel-media[href*="/necklace_rose_moon/"] img,.jewel-media[href*="/jewelry_set/"] img,.jewel-media[href*="/earrings_orbital_echo/"] img{object-fit:contain;padding:16px}
+.jewel-media[href*="/necklace_rose_moon/"]:hover img,.jewel-media[href*="/jewelry_set/"]:hover img,.jewel-media[href*="/earrings_orbital_echo/"]:hover img{transform:none}
+@media(max-width:600px){
+  .about{padding-top:30px}
+  .about-heading{grid-template-columns:minmax(0,1fr) 100px;gap:8px;margin:18px 0 43px}
+  .about-heading h1{font-size:43px;white-space:normal;flex:1}
+  .about-orbit{width:100px;opacity:.85;pointer-events:auto}
+  .about-orbit .orbit-scene,.skills-orbit .orbit-scene{width:120px;height:126px}
+  .skills-section .split{grid-template-columns:minmax(0,1fr) 100px;gap:8px}
+  .about-grid{gap:30px}
+  .header nav{gap:12px;font-size:12px}
+  .header .brand{font-size:15px;gap:4px}
+  .chemical-mark{width:25px;height:25px}
+  .language{font-size:12px;gap:4px}
+  .footer{flex-wrap:wrap;gap:16px;padding-block:20px}
+  .footer>span{font-size:11px}
+  .jewel-links{flex-wrap:wrap;gap:12px}
+}
+.orbit-scene:has(canvas) .orbit-fallback{display:none}
+.orbit-scene{cursor:grab;touch-action:pan-y}
+.orbit-scene:active{cursor:grabbing}
+.orbit-scene canvas{pointer-events:auto}
+a{transition:color .2s ease}
+body a:hover,body .header nav a:hover,body .header nav a.router-link-active:hover{color:var(--turnip)}
+@media(max-width:600px){.hero h1{font-size:clamp(42px,10.8vw,64px)}.hero-title{margin-top:115px}.hero h1 em{line-height:1.22}.repo-serial{background:#24242ecc;padding:5px}.contact-grid a{overflow-wrap:anywhere}}

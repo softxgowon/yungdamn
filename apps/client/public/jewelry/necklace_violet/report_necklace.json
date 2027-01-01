@@ -1,0 +1,50 @@
+{
+  "set": "Violet Dream necklace (bifari cascade), @glint.jewelry.studio reel Dfd_I8QC2YL",
+  "reference": "video frame f06_t3.57.jpg (3.05 px/mm), violet crystals cascade",
+  "units": "mm / g",
+  "weights": {
+    "necklace": {
+      "metal_volume_mm3": 12593.3,
+      "Au585_g": 171.27,
+      "Ag925_g": 130.47,
+      "GoldFilled_g": 112.08,
+      "Brass_g": 107.04,
+      "stones_mm3": {
+        "stone_CatsEye": 447.1,
+        "stone_Band": 46.3,
+        "stone_CZ": 51.0,
+        "crystal_Lavender": 7733.5,
+        "crystal_Violet": 6547.5
+      },
+      "stones_g": {
+        "CatsEye_glass": 1.26,
+        "CZ_top": 0.3,
+        "Crystals_beads_drops": 37.84
+      },
+      "total_g_Au585": 210.67
+    }
+  },
+  "specs": [
+    "Медальон: камень кошачий глаз 15x22x6 мм в овальной оправе 25x35 с верёвочным рантом и 3 маркиз-листами на сторону",
+    "Ворот: 2 цепи на сторону + 3 хвоста ярусов; шариковая цепь d2.0 мм",
+    "Гирлянды: 3 яруса на сторону, бисерная выкладка биконус 5.5 / круглая бусина 4.5 / шарик 4.5 мм",
+    "Подвески: 15 капель (8x12, 10x16, 12x16) в филигранных шапочках h4.5 мм",
+    "Центральный каскад: 3 нити веером, кончики капель до -139/-153/-168 мм"
+  ],
+  "sizes": {
+    "bib_height_mm": 168.0,
+    "bib_width_mm": 216.0,
+    "medallion_mm": "48 x 45 (bezel 25x35 + wings/scrolls)",
+    "stone_mm": "15 x 22 x 6",
+    "drops_mm": "8x12 / 10x16 / 12x16",
+    "bicone_mm": "5.5",
+    "gold_ball_mm": "4.5",
+    "chain_mm": "ball d2, pitch 2.1"
+  },
+  "stone_materials": {
+    "CatsEye": "стекло кошачий глаз, фиолет с белой полосой, SG 2.55",
+    "Crystals": "хрустальные биконусы/капли (фиолет/лаванда), SG 2.65",
+    "CZ_top": "цирконий сине-фиолетовый, SG 5.9"
+  },
+  "objects_placed": 1386
+}

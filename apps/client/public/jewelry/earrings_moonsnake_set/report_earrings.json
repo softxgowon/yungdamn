@@ -1,0 +1,76 @@
+{
+  "set": "moon+snake earrings (pair), @cutethingscommin post Dg3HKdhlHvD item 2",
+  "reference": "video vid2_Dg3HKdhlHvD.mp4 (beige-pink iridescent moon pair)",
+  "version": "v2 rebuild (v1 rejected)",
+  "units": "mm / g",
+  "weights": {
+    "pair": {
+      "metal_volume_mm3": 1886.0,
+      "Au585_g": 25.65,
+      "Ag925_g": 19.54,
+      "GoldFilled_g": 16.79,
+      "Brass_g": 16.03,
+      "stones_mm3": {
+        "stone_Glass": 632.7,
+        "stone_CZ": 603.4
+      },
+      "stones_g": {
+        "Glass_moonstone": 1.58,
+        "CZ": 2.12
+      },
+      "total_g_Au585": 29.35
+    },
+    "single_earring": {
+      "Au585_g": 12.82,
+      "Ag925_g": 9.77,
+      "GoldFilled_g": 8.39,
+      "Brass_g": 8.02,
+      "stones_g": {
+        "Glass_moonstone": 0.79,
+        "CZ": 1.06
+      }
+    }
+  },
+  "wire_specs": [
+    "Змейка: тело d3.8 мм (труба), длина пути 65 мм, плетёные рёбра-канат каждые 2.40 мм + bump-карта чешуи",
+    "Голова: спиральный завиток над луной (внешний d10.0 мм) с конической мордой, кусающей стекло; хвост-катушка 1.25 оборота (внешний d13.6 мм) под луной с коническим остриём",
+    "Кинжалы-звезды: длинный 18 мм (звезда d9.0) и короткий 11 мм (звезда d6.0): тонкая игла сверху, 4-лучевая звезда внизу",
+    "Подвесы: 3 подушки-CZ 6.6x4.0 мм в 4-лапковых корзинках с колечками-бейлами d3.0 и джу-рингами d2.1 (2 под катушкой, 1 нанизана на канат сбоку, под ней короткий кинжал-звезда, под катушкой длинный кинжал-звезда)",
+    "Штифт-гвоздик: d0.9 x 9 мм, 2 шт"
+  ],
+  "sizes": {
+    "single_mm": "W 27.5 x H 53.2",
+    "pair_mm": "W 62.8 x H 53.2",
+    "moon_outer_diameter_mm": 15.0,
+    "glass_thickness_mm": 3.0,
+    "mouth_deg": 94.0,
+    "snake_wire_diameter_mm": 3.8,
+    "coil_outer_diameter_mm": 13.6,
+    "spacing_between_moon_centers_mm": 32.0,
+    "cushion_cz_mm": "6.6 x 6.6 x 4",
+    "dagger_long_mm": 17.9,
+    "dagger_short_mm": 11.4,
+    "post_mm": "d0.9 x 9"
+  },
+  "stone_seats": {
+    "Glass_crescent": "держится змейкой (обвита по внешнему контуру) + штифт с тыла; в производстве клей-глиттер-смола",
+    "Cushion_CZ": "4 угловые лапки + кольцо-корзинка, посадка с натягом"
+  },
+  "stone_materials": {
+    "Glass_moonstone": "стекло с иризацией бежево-розовое с блёстками, SG 2.5",
+    "CZ": "цирконий-стразы, SG 3.52"
+  },
+  "composite": {
+    "method": "disc-to-disc per-ear mapping (theta=0): photo_px = k*render_px + t; k = 2*photo_R/125.67; t = c_photo - k*c_render(marker plane); alpha-over L then R; render split at px 574.5",
+    "ref_frame": "ref/f2_130.jpg",
+    "outputs": ["comp_130.jpg", "check_130.png"],
+    "solve": {
+      "L": {"k": 0.98146, "th": 0.0, "t": [-117.58, -162.81], "photo_R": 61.67, "center": [312.8, 421.3]},
+      "R": {"k": 0.97875, "th": 0.0, "t": [-229.92, -163.50], "photo_R": 61.5, "center": [465.5, 419.0]}
+    },
+    "accepted_differences": [
+      "подвесы модели длиннее фото: CZ под катушкой ~23.5 мм ниже центра луны vs ~16.3 мм на фото (разница ~7 мм)",
+      "межцентровое на фото ~1.2 d луны vs 32 мм (2.13 d) в модели — per-ear независимые (k, t)"
+    ]
+  }
+}

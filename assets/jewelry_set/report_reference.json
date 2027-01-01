@@ -1,0 +1,83 @@
+{
+  "reference": "https://www.instagram.com/reel/DD7mg7FSyAg/?lqvp=MTQzbThoZWJsZ2JhNg==",
+  "units": "mm",
+  "scale_note": "Model dimensions are design assumptions; the reference has no scale.",
+  "items": {
+    "01_Ring_Rose": {
+      "bbox_mm": [
+        19.2,
+        9.207,
+        22.75
+      ],
+      "metal_component_volume_mm3": 95.953,
+      "glass_component_volume_mm3": 159.185,
+      "metal_mass_estimate_g": {
+        "Ag925": 0.994,
+        "Brass": 0.816
+      },
+      "object_count": 39
+    },
+    "02_Ring_OpenScroll": {
+      "bbox_mm": [
+        19.23,
+        11.123,
+        20.71
+      ],
+      "metal_component_volume_mm3": 49.568,
+      "glass_component_volume_mm3": 55.742,
+      "metal_mass_estimate_g": {
+        "Ag925": 0.514,
+        "Brass": 0.421
+      },
+      "object_count": 12
+    },
+    "03_Ring_Petal": {
+      "bbox_mm": [
+        18.9,
+        11.659,
+        20.314
+      ],
+      "metal_component_volume_mm3": 43.948,
+      "glass_component_volume_mm3": 28.832,
+      "metal_mass_estimate_g": {
+        "Ag925": 0.455,
+        "Brass": 0.374
+      },
+      "object_count": 5
+    },
+    "05_HandChain": {
+      "bbox_mm": [
+        59.825,
+        122.353,
+        62.673
+      ],
+      "metal_component_volume_mm3": 346.689,
+      "glass_component_volume_mm3": 454.541,
+      "metal_mass_estimate_g": {
+        "Ag925": 3.592,
+        "Brass": 2.947
+      },
+      "object_count": 64
+    },
+    "06_Bracelet": {
+      "bbox_mm": [
+        59.825,
+        26.028,
+        62.673
+      ],
+      "metal_component_volume_mm3": 141.031,
+      "glass_component_volume_mm3": 255.032,
+      "metal_mass_estimate_g": {
+        "Ag925": 1.461,
+        "Brass": 1.199
+      },
+      "object_count": 24
+    }
+  },
+  "geometry": {
+    "object_count": 144,
+    "valid_closed_solids": true
+  },
+  "manufacturing_note": "Visual CAD assembly, not a validated manufacturing file. Bead holes, final wire joints and clasp construction require manufacturing design.",
+  "volume_note": "Sum of component volumes before assembly union; intersections are counted more than once. Mass values are estimates."
+}

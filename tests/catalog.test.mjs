@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFile, readdir, stat } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { join } from 'node:path'
-import { excluded, mapRepository, escapeHtml } from '../scripts/catalog.mjs'
+import { excluded, mapRepository, escapeHtml } from '../scripts/catalog.ts'
 const publicDir = fileURLToPath(new URL('../apps/client/public/', import.meta.url))
 test('excluded repositories include the postsap spelling variant', () => {
   for (const name of ['hanadoki-shop', 'vetsoft', 'postsap', 'postsapp']) assert.ok(excluded.has(name))
